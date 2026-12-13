@@ -1,0 +1,31 @@
+{
+  "desktop": {
+    "viewport": {
+      "dpr": 0.9999999905822676,
+      "height": 900,
+      "width": 1440
+    },
+    "height": 6600,
+    "elementsMatchingOriginal": 59
+  },
+  "mobile": {
+    "viewport": {
+      "dpr": 0.9999999905822676,
+      "height": 840,
+      "width": 390
+    },
+    "height": 4775,
+    "elementsMatchingOriginal": 56
+  },
+  "date": "2026-12-14",
+  "commands": [
+    "npm.cmd ci",
+    "$env:PORT = \"4174\"",
+    "npm.cmd start"
+  ],
+  "url": "http://127.0.0.1:4174/",
+  "sourceFileHashesMatched": 33,
+  "consoleErrors": 0,
+  "observedExternalResourceLoads": 0,
+  "status": "passed"
+}
